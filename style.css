@@ -4,7 +4,6 @@ body{
   background-image:url('time.jpg');
   background-repeat: no repeat;
   background-position:cover;
-  display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
